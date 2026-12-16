@@ -1,0 +1,67 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. The actor beyond the plan",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Reasoning with deterministic actions",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Refine tasks as you act",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Plan and act over time",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Deliberation when outcomes are choices of the environment",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Deliberation with probabilities and costs",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Beyond choosing actions",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Connect deliberation to execution",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A. Search under outcomes and subgoals",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B. Condense mutually reachable vertices",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and numbering",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Synthesis questions",
+    "part": "Guide"
+  }
+]

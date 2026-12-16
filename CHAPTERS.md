@@ -1,0 +1,15 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1. The actor beyond the plan](docs/01.md)
+- [2. Reasoning with deterministic actions](docs/02.md)
+- [3. Refine tasks as you act](docs/03.md)
+- [4. Plan and act over time](docs/04.md)
+- [5. Deliberation when outcomes are choices of the environment](docs/05.md)
+- [6. Deliberation with probabilities and costs](docs/06.md)
+- [7. Beyond choosing actions](docs/07.md)
+- [8. Connect deliberation to execution](docs/08.md)
+- [Appendix A. Search under outcomes and subgoals](docs/app-a.md)
+- [Appendix B. Condense mutually reachable vertices](docs/app-b.md)
+- [Edition and numbering](docs/references.md)
+- [Synthesis questions](docs/review.md)
